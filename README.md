@@ -1,81 +1,61 @@
-<h1 align="center">👋 Hi, I'm ditthtzyrine</h1>
+<div align="center">
+  <h1>Hi there, I'm Leonardo Ditthtzyriness 👋</h1>
+  <p><strong>Software Engineer • Full-Stack Web & Automation Bot Developer</strong></p>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=7C3AED&width=500&lines=Full-Stack+Developer;Web+Enthusiast;Building+modern+digital+experiences" alt="Typing SVG" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Focus-FullStack-7C3AED?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Interest-UI%2FUX-EC4899?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Always-Learning-22C55E?style=for-the-badge" />
-</p>
-
-I’m a developer who enjoys building modern, interactive, and responsive web experiences. I love turning ideas into useful products, crafting clean interfaces, and continuously experimenting with new technologies.
-
----
-
-## 🚀 About Me
-
-- 💻 Building web applications and personal projects
-- 🎨 Interested in modern UI/UX and interactive experiences
-- ⚡ Exploring full-stack development
-- 🛠️ Always learning and improving
-- 🌐 Portfolio: [ditthtzyrine](https://ditthtzyriness.vercel.app/)
+  <p>
+    <a href="https://ditthtzyriness.vercel.app">
+      <img src="https://img.shields.io/badge/PORTFOLIO-DITTHTZYRINESS.VERCEL.APP-0ea5e9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+    </a>
+    <a href="https://github.com/Ditthtzyriness">
+      <img src="https://img.shields.io/badge/GITHUB-DITTHTZYRINESS-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    </a>
+    <a href="https://instagram.com/ditthtzyrine">
+      <img src="https://img.shields.io/badge/INSTAGRAM-DITTHTZYRINE-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+    </a>
+  </p>
+</div>
 
 ---
 
-## 🧰 Tech Stack
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,tailwind,vite,git,github" />
-</p>
-
----
-
-## 📌 Featured Project
-
-### Personal Portfolio
-A modern personal portfolio showcasing my projects, skills, and development journey.
-
-**Tech:** React • TypeScript • Tailwind CSS • Vite  
-**Live:** [MyPortfolio](https://ditthtzyriness.vercel.app/)
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Ditthtzyriness&show_icons=true&theme=transparent&hide_border=true" height="170" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ditthtzyriness&layout=compact&theme=transparent&hide_border=true" height="170" />
+### 🛠️ Tech Stack & Tools
+<p>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white" />
 </p>
 
 ---
 
-## 🔥 Contribution Streak
+### 🚀 Featured Projects
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Ditthtzyriness&theme=transparent&hide_border=true" />
-</p>
-
----
-
-## 🌐 Connect With Me
-
-<p align="left">
-  <a href="https://github.com/Ditthtzyriness">
-    <img src="https://img.shields.io/badge/GitHub-Ditthtzyriness-181717?style=for-the-badge&logo=github" />
-  </a>
-  <a href="https://www.instagram.com/ditthtzyrine/">
-    <img src="https://img.shields.io/badge/Instagram-ditthtzyrine-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-  </a>
-</p>
+* **[API Pulse](https://github.com/Ditthtzyriness/api-pulse)** — Lightweight, zero-dependency browser-based REST API & Webhook tester with latency telemetry and 1-click cURL export.
+* **[Webstack Analyzer](https://github.com/Ditthtzyriness/webstack-analyzer)** — Automated web technology fingerprinting and framework detection platform built with PHP 8.3.
+* **[Personal Portfolio](https://ditthtzyriness.vercel.app)** — Modern personal portfolio showcasing projects, skills, and development journey (`React • TypeScript • Tailwind CSS • Vite`).
 
 ---
 
-## ⚡ Mindset
+### 📊 GitHub Stats & Languages
 
-Building things. Breaking things. Learning from both.
+<div align="center">
+  <img height="165" src="https://github-readme-stats-fast.vercel.app/api?username=Ditthtzyriness&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Ditthtzyriness&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top Languages" />
+</div>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Ditthtzyriness&style=for-the-badge" alt="Profile views" />
-</p>
+### 🔥 Contribution Streak
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=Ditthtzyriness&theme=tokyonight&hide_border=true&background=0d1117" alt="Contribution Streak" />
+</div>
+
+---
+
+### ⚡ Mindset
+> *"Building things. Breaking things. Learning from both."*
+
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=Ditthtzyriness&label=PROFILE%20VIEWS&color=0e75b6&style=for-the-badge" alt="Profile Views" />
+</div>
