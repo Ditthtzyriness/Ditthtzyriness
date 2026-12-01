@@ -1,20 +1,17 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:0ea5e9&height=130&section=header&text=Leonardo%20Ditthtzyriness&fontSize=32&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%E2%80%A2%20Full-Stack%20Architecture,%20Security%20%26%20Automation&descAlignY=60&descSize=14" width="100%" alt="Header Banner" />
+  <img src="https://raw.githubusercontent.com/Ditthtzyriness/Ditthtzyriness/refs/heads/main/hands.jpeg" width="100%" alt="Leonardo Ditthtzyriness Banner" />
+
+  <h1>Leonardo Ditthtzyriness</h1>
+  <p><strong>Software Engineer • Full-Stack Architecture, Static Security &amp; Automation</strong></p>
 
   <a href="https://ditthtzyriness.vercel.app">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=435&height=40&lines=Building+Modular+PHP+8.3+%26+Node.js+Systems;AST+Static+Analysis+%26+Security+Tooling;Multi-Agent+AI+Orchestration+%26+Automation" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=320&height=32&lines=PHP+8.3+%26+Node.js+Systems;AST+Static+Security+Analysis;Multi-Agent+AI+Orchestration" alt="Typing SVG" />
   </a>
 
   <p>
-    <a href="https://ditthtzyriness.vercel.app">
-      <img src="https://img.shields.io/badge/PORTFOLIO-DITTHTZYRINESS.VERCEL.APP-0ea5e9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-    </a>
-    <a href="https://github.com/Ditthtzyriness?tab=repositories">
-      <img src="https://img.shields.io/badge/GITHUB-DITTHTZYRINESS-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-    </a>
-    <a href="https://instagram.com/ditthtzyrine">
-      <img src="https://img.shields.io/badge/INSTAGRAM-DITTHTZYRINE-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-    </a>
+    <a href="https://ditthtzyriness.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0ea5e9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+    <a href="https://github.com/Ditthtzyriness?tab=repositories"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+    <a href="https://instagram.com/ditthtzyrine"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
   </p>
 </div>
 
@@ -23,16 +20,16 @@
 ### 🛠️ Tech Stack & Engineering Arsenal
 
 <div align="center">
-  <img src="https://img.shields.io/badge/PHP_8.3-777BB4?style=for-the-badge&logo=php&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
-  <img src="https://img.shields.io/badge/Linux_%2F_Bash-121011?style=for-the-badge&logo=gnubash&logoColor=white" />
+  <img src="https://img.shields.io/badge/PHP_8.3-777BB4?style=flat-square&logo=php&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" />
+  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white" />
+  <img src="https://img.shields.io/badge/Linux_%2F_Bash-121011?style=flat-square&logo=gnubash&logoColor=white" />
 </div>
 
 ---
@@ -81,5 +78,3 @@
   <br />
   <img src="https://komarev.com/ghpvc/?username=Ditthtzyriness&label=PROFILE%20VIEWS&color=0ea5e9&style=for-the-badge" alt="Profile Views" />
 </div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,50:1e293b,100:0f172a&height=90&section=footer" width="100%" alt="Footer Banner" />
