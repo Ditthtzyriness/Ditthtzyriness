@@ -38,16 +38,10 @@
 
 ---
 
-### 🟩 Contribution Calendar (Activity Graph)
+### 🐍 Contribution Activity
 
 <div align="center">
-  <img src="https://ghchart.rshah.org/26a641/Ditthtzyriness" alt="Ditthtzyriness GitHub Contribution Calendar" width="100%" />
-</div>
-
-<br />
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Ditthtzyriness&bg_color=0d1117&color=39d353&line=26a641&point=39d353&area=true&hide_border=true" alt="Activity Graph" />
+  <img src="https://raw.githubusercontent.com/Ditthtzyriness/Ditthtzyriness/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" width="100%" />
 </div>
 
 ---
