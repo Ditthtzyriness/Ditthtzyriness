@@ -32,6 +32,8 @@
 
 ### 🚀 Featured Projects
 
+* **[JS Obfuscation Auditor Pro](https://github.com/Ditthtzyriness/js-obf-auditor-pro)** — Polyglot JavaScript obfuscation detector, Shannon entropy analyzer & static security auditor (`JavaScript • Python • TypeScript • Web UI`).
+
 * **[API Pulse](https://github.com/Ditthtzyriness/api-pulse)** — Lightweight, zero-dependency browser-based REST API & Webhook tester with latency telemetry and 1-click cURL export.
 * **[Webstack Analyzer](https://github.com/Ditthtzyriness/webstack-analyzer)** — Automated web technology fingerprinting and framework detection platform built with PHP 8.3.
 * **[Personal Portfolio](https://ditthtzyriness.vercel.app)** — Modern personal portfolio showcasing projects, skills, and development journey (`React • TypeScript • Tailwind CSS • Vite`).
