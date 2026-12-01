@@ -38,6 +38,20 @@
 
 ---
 
+### 🟩 Contribution Calendar (Activity Graph)
+
+<div align="center">
+  <img src="https://ghchart.rshah.org/26a641/Ditthtzyriness" alt="Ditthtzyriness GitHub Contribution Calendar" width="100%" />
+</div>
+
+<br />
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Ditthtzyriness&bg_color=0d1117&color=39d353&line=26a641&point=39d353&area=true&hide_border=true" alt="Activity Graph" />
+</div>
+
+---
+
 ### 📊 GitHub Stats & Languages
 
 <div align="center">
@@ -57,5 +71,5 @@
 > *"Building things. Breaking things. Learning from both."*
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=Ditthtzyriness&label=PROFILE%20VIEWS&color=0e75b6&style=for-the-badge" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=Ditthtzyriness&label=PROFILE%20VIEWS&color=26a641&style=for-the-badge" alt="Profile Views" />
 </div>
