@@ -36,6 +36,7 @@
 
 ### 🚀 Featured Open-Source Projects
 
+* **[Wi-Fi Network Analyzer](https://github.com/Ditthtzyriness/wifi-network-analyzer)** — Zero-dependency Wi-Fi spectrum, channel congestion, and cryptographic security auditor with CLI and live web telemetry dashboard (`Python 3 • Network Security • Termux`).
 * **[Kantor AI Template](https://github.com/Ditthtzyriness/kantor-ai-template)** — Autonomous Multi-Agent AI Office Orchestration Engine & War-Room Dashboard with weighted intent routing, prompt-injection defense, and dual offline/LLM execution (`PHP 8.3 • PDO SQLite • Multi-Agent`).
 * **[JS Obfuscation Auditor Pro](https://github.com/Ditthtzyriness/js-obf-auditor-pro)** — Polyglot JavaScript obfuscation detector, Shannon entropy analyzer, and static security auditor across CLI and Web UI (`JavaScript • Python • TypeScript`).
 * **[DevFolio Engine](https://github.com/Ditthtzyriness/devfolio-engine)** — Schema-validated, config-driven developer portfolio template with interactive terminal UI and live GitHub REST API sync (`JavaScript • TypeScript • Python • CSS`).
